@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://yqsbrpru8be0"]
+
+[ext_resource type="Script" uid="uid://b7dtb1xiwsvvj" path="res://node_2d.gd" id="1_nau6d"]
+
+[node name="Node2D" type="Node2D" unique_id=1385357071]
+script = ExtResource("1_nau6d")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1316487765]
+offset_right = 40.0
+offset_bottom = 40.0

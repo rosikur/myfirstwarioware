@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://gkxnptbc1qq7"]
+
+[ext_resource type="Script" uid="uid://d0nicwo8issnj" path="res://timer.gd" id="1_3mivm"]
+[ext_resource type="Texture2D" uid="uid://srxxednp8in6" path="res://resources/IMG_0326.jpg" id="2_lwxgr"]
+[ext_resource type="Texture2D" uid="uid://cdjjattpmap6r" path="res://resources/hardcore.png" id="3_8wodn"]
+
+[node name="level_scene" type="Node2D" unique_id=1658275945]
+script = ExtResource("1_3mivm")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1294186113]
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("2_lwxgr")
+
+[node name="hearts" type="HBoxContainer" parent="." unique_id=1568807810]
+offset_right = 656.0
+offset_bottom = 128.0
+
+[node name="hardCoreHearts1" type="TextureRect" parent="hearts" unique_id=1968133352]
+layout_mode = 2
+texture = ExtResource("3_8wodn")
+
+[node name="hardCoreHearts2" type="TextureRect" parent="hearts" unique_id=1654079946]
+layout_mode = 2
+texture = ExtResource("3_8wodn")
+
+[node name="hardCoreHearts3" type="TextureRect" parent="hearts" unique_id=922383091]
+layout_mode = 2
+texture = ExtResource("3_8wodn")
+
+[node name="hardCoreHearts4" type="TextureRect" parent="hearts" unique_id=1579660335]
+layout_mode = 2
+texture = ExtResource("3_8wodn")
+
+[node name="hardCoreHearts5" type="TextureRect" parent="hearts" unique_id=2006171860]
+layout_mode = 2
+texture = ExtResource("3_8wodn")
+
+[node name="timer" type="RichTextLabel" parent="." unique_id=524217690]
+offset_left = 910.0
+offset_top = -9.0
+offset_right = 1109.0
+offset_bottom = 146.0
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/normal_font_size = 123
+text = "0.0"

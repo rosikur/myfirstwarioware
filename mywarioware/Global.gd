@@ -1,5 +1,6 @@
 extends Node
-
+var blocks_destroyed =0
+var blocks_build = 0 
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
