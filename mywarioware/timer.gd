@@ -30,7 +30,11 @@ func _process(delta:float) -> void:
 			hrt3.hide()
 			hrt4.hide()
 		0:
-			hearts.hide()
+			hrt1.hide()
+			hrt2.hide()
+			hrt3.hide()
+			hrt4.hide()
+			hrt5.hide()
 	timer.text = str(time)
 func Timer(start_time: float):
 	time = start_time
@@ -45,10 +49,7 @@ func wait(seconds: float) -> void:
 			
 
 # Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
+
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass

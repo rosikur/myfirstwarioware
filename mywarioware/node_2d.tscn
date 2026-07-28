@@ -7,8 +7,8 @@
 script = ExtResource("1_0e48y")
 
 [node name="Img0326" type="Sprite2D" parent="." unique_id=901863046]
-position = Vector2(574, 320)
-scale = Vector2(1.2957109, 1.2971888)
+position = Vector2(575, 320)
+scale = Vector2(1.6686046, 1.2971888)
 texture = ExtResource("1_wtcfe")
 
 [node name="Title" type="RichTextLabel" parent="." unique_id=416728323]

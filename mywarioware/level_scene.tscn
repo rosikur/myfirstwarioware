@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://d0nicwo8issnj" path="res://timer.gd" id="1_3mivm"]
 [ext_resource type="Texture2D" uid="uid://srxxednp8in6" path="res://resources/IMG_0326.jpg" id="2_lwxgr"]
 [ext_resource type="Texture2D" uid="uid://cdjjattpmap6r" path="res://resources/hardcore.png" id="3_8wodn"]
+[ext_resource type="Script" uid="uid://b7dtb1xiwsvvj" path="res://node_2d.gd" id="4_lwxgr"]
 
 [node name="level_scene" type="Node2D" unique_id=1658275945]
 script = ExtResource("1_3mivm")
@@ -37,10 +38,11 @@ layout_mode = 2
 texture = ExtResource("3_8wodn")
 
 [node name="timer" type="RichTextLabel" parent="." unique_id=524217690]
-offset_left = 910.0
-offset_top = -9.0
-offset_right = 1109.0
-offset_bottom = 146.0
+offset_left = 940.0
+offset_top = 3.0
+offset_right = 1139.0
+offset_bottom = 158.0
 theme_override_constants/outline_size = 30
 theme_override_font_sizes/normal_font_size = 123
 text = "0.0"
+script = ExtResource("4_lwxgr")
