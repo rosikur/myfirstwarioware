@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://ctuhaahyfrvtq"]
+
+[ext_resource type="Script" uid="uid://d2xj888cc7nu3" path="res://ThemedTimer.gd" id="1_qdhxh"]
+
+[node name="ThemedTimer" type="Node2D" unique_id=739381298]
+script = ExtResource("1_qdhxh")
+
+[node name="timer" type="RichTextLabel" parent="." unique_id=337813618]
+unique_name_in_owner = true
+offset_left = 878.00006
+offset_top = 15.0
+offset_right = 1038.0
+offset_bottom = 149.0
+theme_override_font_sizes/normal_font_size = 70
+text = "0:00
+"

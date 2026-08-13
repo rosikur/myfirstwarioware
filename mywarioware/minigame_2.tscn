@@ -1,0 +1,117 @@
+[gd_scene format=3 uid="uid://c06cg3v8g3b2g"]
+
+[ext_resource type="Script" uid="uid://cykiv2ai5xlyr" path="res://minigame_2.gd" id="1_3qiw4"]
+[ext_resource type="PackedScene" uid="uid://ctuhaahyfrvtq" path="res://ThemedTimer.tscn" id="2_gc66t"]
+[ext_resource type="Texture2D" uid="uid://bekfltbebfs6x" path="res://resources/SHARE_20260729_1114550.jpeg" id="3_n6gid"]
+[ext_resource type="Texture2D" uid="uid://drfh0moma0c2m" path="res://resources/images.jpg" id="4_u32kt"]
+[ext_resource type="Script" uid="uid://347fce4vv10b" path="res://button_1.gd" id="5_v84ot"]
+
+[node name="Minigame_2" type="Node2D" unique_id=703803542]
+script = ExtResource("1_3qiw4")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=812054207]
+offset_top = -2.0
+offset_right = 1154.0
+offset_bottom = 646.0
+texture = ExtResource("3_n6gid")
+expand_mode = 1
+
+[node name="Button1" type="TextureButton" parent="." unique_id=1210717525]
+offset_left = 426.0
+offset_top = 469.0
+offset_right = 579.0
+offset_bottom = 622.0
+scale = Vector2(0.25, 0.25)
+toggle_mode = true
+texture_pressed = ExtResource("4_u32kt")
+stretch_mode = 4
+script = ExtResource("5_v84ot")
+
+[node name="Button2" type="TextureButton" parent="." unique_id=1231044752]
+offset_left = 685.0
+offset_top = 381.0
+offset_right = 838.0
+offset_bottom = 534.0
+scale = Vector2(0.25, 0.25)
+toggle_mode = true
+texture_pressed = ExtResource("4_u32kt")
+stretch_mode = 4
+script = ExtResource("5_v84ot")
+
+[node name="Button3" type="TextureButton" parent="." unique_id=1096247627]
+offset_left = 600.0
+offset_top = 334.0
+offset_right = 753.0
+offset_bottom = 487.0
+scale = Vector2(0.25, 0.25)
+toggle_mode = true
+texture_pressed = ExtResource("4_u32kt")
+stretch_mode = 4
+script = ExtResource("5_v84ot")
+
+[node name="Button4" type="TextureButton" parent="." unique_id=1146206181]
+offset_left = 645.0
+offset_top = 469.0
+offset_right = 798.0
+offset_bottom = 622.0
+scale = Vector2(0.25, 0.25)
+toggle_mode = true
+texture_pressed = ExtResource("4_u32kt")
+stretch_mode = 4
+script = ExtResource("5_v84ot")
+
+[node name="Button5" type="TextureButton" parent="." unique_id=633334385]
+offset_left = 558.0
+offset_top = 416.0
+offset_right = 711.0
+offset_bottom = 569.0
+scale = Vector2(0.25, 0.25)
+toggle_mode = true
+texture_pressed = ExtResource("4_u32kt")
+stretch_mode = 4
+script = ExtResource("5_v84ot")
+
+[node name="Button6" type="TextureButton" parent="." unique_id=1687621974]
+offset_left = 470.0
+offset_top = 376.0
+offset_right = 623.0
+offset_bottom = 529.0
+scale = Vector2(0.25, 0.25)
+toggle_mode = true
+texture_pressed = ExtResource("4_u32kt")
+stretch_mode = 4
+script = ExtResource("5_v84ot")
+
+[node name="Button7" type="TextureButton" parent="." unique_id=563392360]
+offset_left = 384.0
+offset_top = 335.0
+offset_right = 537.0
+offset_bottom = 488.0
+scale = Vector2(0.25, 0.25)
+toggle_mode = true
+texture_pressed = ExtResource("4_u32kt")
+stretch_mode = 4
+script = ExtResource("5_v84ot")
+
+[node name="Button8" type="TextureButton" parent="." unique_id=483974443]
+offset_left = 556.0
+offset_top = 272.0
+offset_right = 709.0
+offset_bottom = 425.0
+scale = Vector2(0.25, 0.25)
+toggle_mode = true
+texture_pressed = ExtResource("4_u32kt")
+stretch_mode = 4
+script = ExtResource("5_v84ot")
+
+[node name="ThemedTimer" parent="." unique_id=739381298 instance=ExtResource("2_gc66t")]
+position = Vector2(4, 6)
+
+[connection signal="pressed" from="Button1" to="Button1" method="_on_pressed"]
+[connection signal="pressed" from="Button2" to="Button2" method="_on_pressed"]
+[connection signal="pressed" from="Button3" to="Button3" method="_on_pressed"]
+[connection signal="pressed" from="Button4" to="Button4" method="_on_pressed"]
+[connection signal="pressed" from="Button5" to="Button5" method="_on_pressed"]
+[connection signal="pressed" from="Button6" to="Button6" method="_on_pressed"]
+[connection signal="pressed" from="Button7" to="Button7" method="_on_pressed"]
+[connection signal="pressed" from="Button8" to="Button8" method="_on_pressed"]

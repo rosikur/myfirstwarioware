@@ -1,32 +1,212 @@
 [gd_scene format=3 uid="uid://c4p6muguap4h2"]
 
 [ext_resource type="Texture2D" uid="uid://bobbdciir7pxh" path="res://resources/SHARE_20260728_0632210.jpeg" id="1_2n61g"]
+[ext_resource type="Script" uid="uid://bpklxh4yr87dw" path="res://minigame_1.gd" id="1_wh6qq"]
+[ext_resource type="PackedScene" uid="uid://cnplqp3g4cjan" path="res://player.tscn" id="2_gi7k6"]
+[ext_resource type="Texture2D" uid="uid://dfnr2ny5xt3cj" path="res://resources/11-2-minecraft-diamond-png.png" id="3_0hvi2"]
+[ext_resource type="PackedScene" uid="uid://ctuhaahyfrvtq" path="res://ThemedTimer.tscn" id="3_or1ld"]
+[ext_resource type="Script" uid="uid://b164slcy0oa3l" path="res://diamonds.gd" id="3_r6gmb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gi7k6"]
+size = Vector2(192.75, 62)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_i3pqv"]
-size = Vector2(1149.75, 62)
+size = Vector2(195.75, 62)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0hvi2"]
+size = Vector2(195.75, 62)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r6gmb"]
+size = Vector2(1150, 75)
+
+[sub_resource type="Animation" id="Animation_0hvi2"]
+length = 1.0333333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = false
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(143, 235)]
+}
+
+[sub_resource type="Animation" id="Animation_r6gmb"]
+resource_name = "floating"
+length = 2.0
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1, 2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(143, 235), Vector2(143, 216), Vector2(143, 237)]
+}
+
+[sub_resource type="Animation" id="Animation_wh6qq"]
+resource_name = "floating1"
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_wh6qq"]
+_data = {
+&"RESET": SubResource("Animation_0hvi2"),
+&"floating": SubResource("Animation_r6gmb"),
+&"floating1": SubResource("Animation_wh6qq")
+}
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_wsood"]
+radius = 43.0
+height = 86.0
 
 [node name="Minigame_1" type="Node2D" unique_id=240765941]
+script = ExtResource("1_wh6qq")
 
-[node name="ScrollingBackground" type="Parallax2D" parent="." unique_id=677699873]
-repeat_size = Vector2(1000, 0)
-autoscroll = Vector2(100, 0)
-
-[node name="Background" type="TextureRect" parent="ScrollingBackground" unique_id=775821013]
-offset_left = -2.0
-offset_right = 3838.0
-offset_bottom = 2160.0
+[node name="Background" type="TextureRect" parent="." unique_id=775821013]
+offset_left = -4.0
+offset_top = 2.0
+offset_right = 1175.0
+offset_bottom = 651.0
 texture = ExtResource("1_2n61g")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="ThemedTimer" parent="." unique_id=739381298 instance=ExtResource("3_or1ld")]
+position = Vector2(39, 58)
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1167532369]
 position = Vector2(109, 171)
 
-[node name="ColorRect" type="ColorRect" parent="StaticBody2D" unique_id=1646706971]
-offset_left = -15.0
-offset_top = 2068.0
-offset_right = 3861.0
-offset_bottom = 2175.0
-color = Color(0.7875421, 4.1633098e-06, 5.7756904e-07, 1)
+[node name="plat1" type="CollisionShape2D" parent="StaticBody2D" unique_id=962651879]
+position = Vector2(787.21875, 332)
+shape = SubResource("RectangleShape2D_gi7k6")
+one_way_collision = true
+one_way_collision_margin = 24.0
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=962651879]
-position = Vector2(-1559, 1864)
+[node name="plat3" type="CollisionShape2D" parent="StaticBody2D" unique_id=402461538]
+position = Vector2(169.25, 207)
 shape = SubResource("RectangleShape2D_i3pqv")
+
+[node name="plat2" type="CollisionShape2D" parent="StaticBody2D" unique_id=1419555805]
+position = Vector2(474.5, 271)
+shape = SubResource("RectangleShape2D_0hvi2")
+
+[node name="player" parent="StaticBody2D" unique_id=1390358257 instance=ExtResource("2_gi7k6")]
+position = Vector2(515, 403)
+
+[node name="flor" type="CollisionShape2D" parent="StaticBody2D" unique_id=385809865]
+position = Vector2(463, 477)
+shape = SubResource("RectangleShape2D_r6gmb")
+
+[node name="diamonds" type="Node2D" parent="." unique_id=2050038884]
+position = Vector2(143, 235)
+script = ExtResource("3_r6gmb")
+
+[node name="diamond" type="TextureRect" parent="diamonds" unique_id=887401228]
+offset_left = -10.0
+offset_top = 33.0
+offset_right = 129.0
+offset_bottom = 112.0
+texture = ExtResource("3_0hvi2")
+expand_mode = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="Animation" type="AnimationPlayer" parent="diamonds" unique_id=175480339]
+libraries/ = SubResource("AnimationLibrary_wh6qq")
+
+[node name="Area2D" type="Area2D" parent="diamonds" unique_id=1303043194]
+position = Vector2(-130, -24.375809)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="diamonds/Area2D" unique_id=298286928]
+position = Vector2(188, 97)
+shape = SubResource("CapsuleShape2D_wsood")
+
+[node name="diamonds2" type="Node2D" parent="." unique_id=822995596]
+position = Vector2(923, 497)
+script = ExtResource("3_r6gmb")
+
+[node name="diamond" type="TextureRect" parent="diamonds2" unique_id=130235547]
+offset_left = -10.0
+offset_top = 33.0
+offset_right = 129.0
+offset_bottom = 112.0
+texture = ExtResource("3_0hvi2")
+expand_mode = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="Animation" type="AnimationPlayer" parent="diamonds2" unique_id=1623836924]
+libraries/ = SubResource("AnimationLibrary_wh6qq")
+
+[node name="Area2D" type="Area2D" parent="diamonds2" unique_id=1872182916]
+position = Vector2(-130, -24.375809)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="diamonds2/Area2D" unique_id=509243279]
+position = Vector2(188, 97)
+shape = SubResource("CapsuleShape2D_wsood")
+
+[node name="diamonds3" type="Node2D" parent="." unique_id=97373150]
+position = Vector2(797, 353)
+script = ExtResource("3_r6gmb")
+
+[node name="diamond" type="TextureRect" parent="diamonds3" unique_id=2040583653]
+offset_left = -10.0
+offset_top = 33.0
+offset_right = 129.0
+offset_bottom = 112.0
+texture = ExtResource("3_0hvi2")
+expand_mode = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="Animation" type="AnimationPlayer" parent="diamonds3" unique_id=1584197059]
+libraries/ = SubResource("AnimationLibrary_wh6qq")
+
+[node name="Area2D" type="Area2D" parent="diamonds3" unique_id=822836359]
+position = Vector2(-130, -24.375809)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="diamonds3/Area2D" unique_id=1926305126]
+position = Vector2(188, 97)
+shape = SubResource("CapsuleShape2D_wsood")
+
+[node name="diamonds4" type="Node2D" parent="." unique_id=1390779775]
+position = Vector2(488, 295)
+script = ExtResource("3_r6gmb")
+
+[node name="diamond" type="TextureRect" parent="diamonds4" unique_id=2096186037]
+offset_left = -10.0
+offset_top = 33.0
+offset_right = 129.0
+offset_bottom = 112.0
+texture = ExtResource("3_0hvi2")
+expand_mode = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="Animation" type="AnimationPlayer" parent="diamonds4" unique_id=1291479644]
+libraries/ = SubResource("AnimationLibrary_wh6qq")
+
+[node name="Animation" type="AnimationPlayer" parent="diamonds4/Animation" unique_id=502861606]
+libraries/ = SubResource("AnimationLibrary_wh6qq")
+
+[node name="Area2D" type="Area2D" parent="diamonds4" unique_id=1669364871]
+position = Vector2(-130, -24.375809)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="diamonds4/Area2D" unique_id=790277341]
+position = Vector2(188, 97)
+shape = SubResource("CapsuleShape2D_wsood")
+
+[node name="Animation2" type="AnimationPlayer" parent="diamonds4" unique_id=540693045]
+libraries/ = SubResource("AnimationLibrary_wh6qq")
+
+[connection signal="garlic_collected" from="diamonds" to="." method="_on_diamonds_garlic_collected"]
+[connection signal="garlic_collected" from="diamonds" to="StaticBody2D/player" method="_on_diamonds_garlic_collected"]
+[connection signal="garlic_collected" from="diamonds2" to="." method="_on_diamonds_2_garlic_collected"]
+[connection signal="garlic_collected" from="diamonds2" to="StaticBody2D/player" method="_on_diamonds_2_garlic_collected"]
+[connection signal="garlic_collected" from="diamonds3" to="." method="_on_diamonds_3_garlic_collected"]
+[connection signal="garlic_collected" from="diamonds3" to="StaticBody2D/player" method="_on_diamonds_3_garlic_collected"]
+[connection signal="garlic_collected" from="diamonds4" to="." method="_on_diamonds_4_garlic_collected"]
+[connection signal="garlic_collected" from="diamonds4" to="StaticBody2D/player" method="_on_diamonds_4_garlic_collected"]
