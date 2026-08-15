@@ -25,8 +25,8 @@ func _process(_delta: float) -> void: # running every frame brochacho
 	
 	if garlic_collected >= 4: # the double equals is just an argument asking if it's the same, with "=" it'll give an error
 		already_left = true
-		if Global.minigames_done > 3: # we access a global script and see how many minigames have been compeleted
-			go_to("res://minigame_2.tscn") # change current play scene into another, but you make your own finish screen in a later challenge, dont worry abt this rn
+		if Global.minigames_done > 2: # we access a global script and see how many minigames have been compeleted
+			go_to("res://winscene.tscn") # change current play scene into another, but you make your own finish screen in a later challenge, dont worry abt this rn
 		else:
 			go_to("res://minigame_2.tscn") # go back to the intermission scene
 		return
@@ -35,7 +35,7 @@ func _process(_delta: float) -> void: # running every frame brochacho
 		already_left = true
 		Global.minigames_done -=1 #go back a minigame
 		Global.lives -= 1 # lose ur lives
-		go_to("res://ThemedTimer.tscn") # back to intermission
+		go_to("res://lose.tscn") # back to intermission
 		
 
 func garlic_collect() -> void: # cool function that you connect to those garlics

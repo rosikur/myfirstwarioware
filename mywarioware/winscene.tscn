@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://d0e3dws4mpdvy"]
+
+[ext_resource type="Script" uid="uid://dmngnel7go48f" path="res://winscene.gd" id="1_p4ba2"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_q8a5y"]
+load_path = "res://.godot/imported/SHARE_20260814_0410020.jpeg-d6db454620c01e1614c3e7dd57b9ffea.ctex"
+
+[node name="Node2D" type="Node2D" unique_id=1606374382]
+script = ExtResource("1_p4ba2")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1333918118]
+offset_right = 1151.0
+offset_bottom = 643.0
+texture = SubResource("CompressedTexture2D_q8a5y")
+expand_mode = 1
+
+[node name="Playagain" type="Button" parent="." unique_id=1092972517]
+offset_left = 628.0
+offset_top = 387.0
+offset_right = 976.0
+offset_bottom = 424.0
+text = "Play Again"
+
+[node name="quit" type="Button" parent="." unique_id=2044999557]
+offset_left = 630.0
+offset_top = 441.0
+offset_right = 981.0
+offset_bottom = 472.0
+text = "Quit"
+
+[connection signal="pressed" from="Playagain" to="." method="_on_playagain_pressed"]
+[connection signal="pressed" from="quit" to="." method="_on_quit_pressed"]

@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://br5yjpf3v14qc"]
+
+[ext_resource type="Script" uid="uid://blxq5iheytfpm" path="res://lose.gd" id="1_pl8j0"]
+[ext_resource type="Texture2D" uid="uid://44no3fs4l16v" path="res://resources/LOSE.jpeg" id="1_rtc1j"]
+
+[node name="Node2D" type="Node2D" unique_id=1670431996]
+script = ExtResource("1_pl8j0")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=618485346]
+offset_left = -1.0
+offset_top = 1.0
+offset_right = 1149.0
+offset_bottom = 653.0
+texture = ExtResource("1_rtc1j")
+expand_mode = 1
+
+[node name="trygb" type="Button" parent="." unique_id=440036172]
+offset_left = 505.0
+offset_top = 398.0
+offset_right = 619.0
+offset_bottom = 452.0
+text = "Try Again
+Good boy"
+
+[node name="quitls" type="Button" parent="." unique_id=1137491751]
+offset_left = 756.0
+offset_top = 398.0
+offset_right = 1046.0
+offset_bottom = 452.0
+text = "Give Up(LOSER)"
+
+[connection signal="pressed" from="trygb" to="." method="_on_trygb_pressed"]
+[connection signal="pressed" from="quitls" to="." method="_on_quitls_pressed"]

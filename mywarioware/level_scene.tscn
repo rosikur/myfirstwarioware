@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://gkxnptbc1qq7"]
 
 [ext_resource type="Script" uid="uid://d0nicwo8issnj" path="res://timer.gd" id="1_3mivm"]
-[ext_resource type="Texture2D" uid="uid://srxxednp8in6" path="res://resources/IMG_0326.jpg" id="2_lwxgr"]
+[ext_resource type="Texture2D" uid="uid://srxxednp8in6" path="res://resources/skin.jpg" id="2_lwxgr"]
 [ext_resource type="Texture2D" uid="uid://cdjjattpmap6r" path="res://resources/hardcore.png" id="3_8wodn"]
 [ext_resource type="Script" uid="uid://b7dtb1xiwsvvj" path="res://node_2d.gd" id="4_lwxgr"]
 

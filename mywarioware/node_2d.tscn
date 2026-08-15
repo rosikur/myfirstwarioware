@@ -1,13 +1,13 @@
 [gd_scene format=3 uid="uid://bw0n7bl4wyhux"]
 
 [ext_resource type="Script" uid="uid://bespdqnc7penk" path="res://scr.gd" id="1_0e48y"]
-[ext_resource type="Texture2D" uid="uid://srxxednp8in6" path="res://resources/IMG_0326.jpg" id="1_wtcfe"]
+[ext_resource type="Texture2D" uid="uid://srxxednp8in6" path="res://resources/skin.jpg" id="1_wtcfe"]
 
 [node name="TitleScreen" type="Node2D" unique_id=1743679523]
 script = ExtResource("1_0e48y")
 
 [node name="Img0326" type="Sprite2D" parent="." unique_id=901863046]
-position = Vector2(575, 320)
+position = Vector2(575.00006, 313.00003)
 scale = Vector2(1.6686046, 1.2971888)
 texture = ExtResource("1_wtcfe")
 
@@ -32,12 +32,6 @@ theme_override_constants/outline_size = 14
 theme_override_font_sizes/font_size = 26
 text = "Start"
 
-[node name="Setting" type="Button" parent="VBoxContainer" unique_id=1924955710]
-layout_mode = 2
-theme_override_constants/outline_size = 14
-theme_override_font_sizes/font_size = 26
-text = "Control"
-
 [node name="Quit" type="Button" parent="VBoxContainer" unique_id=820085719]
 layout_mode = 2
 theme_override_constants/outline_size = 14
@@ -45,5 +39,4 @@ theme_override_font_sizes/font_size = 26
 text = "Quit"
 
 [connection signal="pressed" from="VBoxContainer/Start" to="." method="_on_start_pressed"]
-[connection signal="pressed" from="VBoxContainer/Setting" to="." method="_on_setting_pressed"]
 [connection signal="pressed" from="VBoxContainer/Quit" to="." method="_on_quit_pressed"]

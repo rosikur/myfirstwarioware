@@ -15,14 +15,14 @@ func _process(_delta: float) -> void:
 	if already_left: # already on our way out
 		return
 	
-	if buttons_pressed >= 8:
-		leave("res://done_screen.tscn" if Global.minigames_done > 3 else "res://timer_screen.tscn")
+	if buttons_pressed >= 7:
+		leave("res://lose.tscn" if Global.minigames_done > 2 else "res://winscene.tscn") 
 		return
 	
 	if timer_end:
 		Global.lives -= 1
 		Global.minigames_done -= 1
-		leave("res://timer_screen.tscn")
+		leave("res://lose.tscn")
 
 
 func leave(path: String) -> void:

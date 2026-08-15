@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cykiv2ai5xlyr" path="res://minigame_2.gd" id="1_3qiw4"]
 [ext_resource type="PackedScene" uid="uid://ctuhaahyfrvtq" path="res://ThemedTimer.tscn" id="2_gc66t"]
-[ext_resource type="Texture2D" uid="uid://bekfltbebfs6x" path="res://resources/SHARE_20260729_1114550.jpeg" id="3_n6gid"]
+[ext_resource type="Texture2D" uid="uid://bekfltbebfs6x" path="res://resources/INV.jpeg" id="3_n6gid"]
 [ext_resource type="Texture2D" uid="uid://drfh0moma0c2m" path="res://resources/images.jpg" id="4_u32kt"]
 [ext_resource type="Script" uid="uid://347fce4vv10b" path="res://button_1.gd" id="5_v84ot"]
 
